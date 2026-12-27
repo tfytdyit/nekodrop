@@ -6,6 +6,16 @@
 
 ---
 
+## Unreleased
+
+### 中文
+
+- **Intel AC 9560（8086:A370）升为白金级**：v3.7.3 在路由器 149 信道并发模式下，同一 1.28 GB 文件双向 AirDrop 实测通过（iPad→PC 34.8 MiB/s，PC→iPad 21.8 MiB/s），期间 Wi‑Fi 保持连接且 ping 12–13 ms；切回 Windows 后约 21 秒恢复 WLAN 并自动重连上网（按需模式空闲 90 秒交还约 15 秒重连，双向 53.4 / 17.2 MiB/s）。路由器在 44、149 或 6 信道时可边连 Wi‑Fi 边用 AirDrop（[#799](https://github.com/zheznanohana/nekodrop/pull/799)）。
+
+### English
+
+- **Intel AC 9560 (8086:A370) is now rated Platinum**: on v3.7.3 at router channel 149, concurrent mode moved the same 1.28 GB file both ways (iPad→PC 34.8 MiB/s, PC→iPad 21.8 MiB/s) with Wi‑Fi connected throughout (12–13 ms ping); switching back restored WLAN in ~21 s and rejoined Wi‑Fi with working Internet (90 s idle on-demand hand-back rejoined in ~15 s; on-demand two-way 53.4 / 17.2 MiB/s). Wi-Fi beside AirDrop still works on router channels 44, 149 or 6 ([#799](https://github.com/zheznanohana/nekodrop/pull/799)).
+
 ## v3.7.4 (Stable / 稳定版)
 
 ### 中文
